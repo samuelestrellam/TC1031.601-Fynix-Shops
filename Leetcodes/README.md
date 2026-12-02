@@ -2,11 +2,11 @@
 
 Tres problemas de LeetCode resueltos en C++. Cada uno cubre un tipo de solución que pide la rúbrica. Los tres tienen el veredicto **Accepted** en la plataforma, y en cada video se muestra la captura del envío. Los videos se reproducen directamente en esta página.
 
-| Tipo de solución | Problema | Estructura / algoritmo | Casos | Runtime | Memoria | Código | Video |
-|---|---|---|---|---|---|---|---|
-| Algoritmos de ordenamiento | [56. Merge Intervals](https://leetcode.com/problems/merge-intervals/) | `std::sort` (introsort) + recorrido voraz | 172 / 172 ✅ | 4 ms (mejor que el 88.21 %) | 23.74 MB | [56_Merge_Intervals.cpp](56_Merge_Intervals.cpp) | [▶ Ver video](#1-algoritmos-de-ordenamiento--56-merge-intervals) |
-| Estructuras lineales | [155. Min Stack](https://leetcode.com/problems/min-stack/) | Pila (`std::stack`) de pares (valor, mínimo) | 46 / 46 ✅ | 187 ms (mejor que el 72.45 %) | 151.99 MB | [155_Min_Stack.cpp](155_Min_Stack.cpp) | [▶ Ver video](#2-estructuras-lineales--155-min-stack) |
-| Estructuras no lineales | [997. Find the Town Judge](https://leetcode.com/problems/find-the-town-judge/) | Grafo dirigido (grados de entrada y salida) | 92 / 92 ✅ | 0 ms (mejor que el 100 %) | 64.98 MB | [997_Find_the_Town_Judge.cpp](997_Find_the_Town_Judge.cpp) | [▶ Ver video](#3-estructuras-no-lineales--997-find-the-town-judge) |
+| Tipo de solución | Problema | Estructura / algoritmo | Casos | Runtime | Memoria | Video |
+|---|---|---|---|---|---|---|
+| Algoritmos de ordenamiento | [56. Merge Intervals](https://leetcode.com/problems/merge-intervals/) | `std::sort` (introsort) + recorrido voraz | 172 / 172 ✅ | 4 ms (mejor que el 88.21 %) | 23.74 MB | [▶ Ver video](#1-algoritmos-de-ordenamiento--56-merge-intervals) |
+| Estructuras lineales | [155. Min Stack](https://leetcode.com/problems/min-stack/) | Pila (`std::stack`) de pares (valor, mínimo) | 46 / 46 ✅ | 187 ms (mejor que el 72.45 %) | 151.99 MB | [▶ Ver video](#2-estructuras-lineales--155-min-stack) |
+| Estructuras no lineales | [997. Find the Town Judge](https://leetcode.com/problems/find-the-town-judge/) | Grafo dirigido (grados de entrada y salida) | 92 / 92 ✅ | 0 ms (mejor que el 100 %) | 64.98 MB | [▶ Ver video](#3-estructuras-no-lineales--997-find-the-town-judge) |
 
 ---
 
